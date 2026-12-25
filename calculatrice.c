@@ -7,6 +7,14 @@ void addition(a,b){
 /*SOUSTRACTION*/
 
 /*DIVISION*/
+void division(float a, float b){
+    if(b != 0){
+        printf("le resutat est :%.2f\n", a/b);
+    }
+    else {
+        printf("erreur: division par zero impossible\n");
+    }
+}
 
 /*MULTIPLICATION*/
 
