@@ -1,2 +1,4 @@
-# TP_calc
-c'est le projet de notre devoir TP
+• Youssef Guerfala : addition
+• Ela Brayek : soustraction
+• Eya Khsouma : multiplication
+• Ghaya Hammami: addition
