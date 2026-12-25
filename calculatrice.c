@@ -5,7 +5,10 @@ void addition(a,b){
     printf("%d",a+b);
 }
 /*SOUSTRACTION*/
-
+void soustraction(float a, float b)
+{
+    printf("le resultat est : %f", a - b);
+}
 /*DIVISION*/
 void division(float a, float b)
 {
