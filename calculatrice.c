@@ -1,12 +1,15 @@
 /*SIMPLE CALCULATRICE*/
 #include <stdio.h>
 /*ADDITION*/
-void addition(a, b)
+void addition(float a, float b)
 {
-    printf("%d", a + b);
+    printf("le resultat est : %f", a + b);
 }
 /*SOUSTRACTION*/
-
+void soustraction(float a, float b)
+{
+    printf("le resultat est : %f", a - b);
+}
 /*DIVISION*/
 void division(float a, float b)
 {
